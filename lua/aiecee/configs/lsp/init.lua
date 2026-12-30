@@ -174,7 +174,8 @@ function M.setup()
 	vim.lsp.enable({
 		"lua_ls",
 		-- "vtsls",
-		"tsgo",
+		-- "tsgo",
+    "tsc",
 		"cssls",
 		"html",
 		"jsonls",
